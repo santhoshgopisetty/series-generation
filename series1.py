@@ -1,3 +1,5 @@
+# [3, 3, 6]
+
 def generateSeries(arr, n) :
     arr[0] = 1
     ser = [3, 3, 6]

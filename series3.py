@@ -1,3 +1,7 @@
+# generate arithematic series with 
+# increasing difference between the numbers
+# 1, 3, 6, 10, 15, 21, 28...
+
 def generateSeries(arr, n) :
     diff = 1
     arr[0] = 1

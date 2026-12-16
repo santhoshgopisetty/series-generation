@@ -1,3 +1,7 @@
+# print even numbers from 1 to 98 where the numbers
+# must contain atleast 3,7,9 in them using method
+# 30, 32, 34, 36, 38, 70, 72, 74, 76, 78, 90, 92, 94, 96, 98
+
 def generateSeries(arr, start, end) :
     # WRITE CODE HERE
 
